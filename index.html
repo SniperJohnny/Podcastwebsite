@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Unfiltered – Nordkorea und die Menschenrechte</title>
+<style>
+:root{color-scheme:dark;--bg:#121212;--panel:#181818;--hover:#2a2a2a;--text:#fff;--sub:#b3b3b3;--green:#1ed760;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#000;color:var(--text);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;display:grid;grid-template-columns:240px 1fr;grid-template-rows:1fr 90px;gap:8px;padding:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom,0px));height:100vh}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.side{grid-row:1;display:flex;flex-direction:column;gap:8px}
+.box{background:var(--bg);border-radius:8px}
+.nav{padding:12px 8px}
+.nav a{display:flex;gap:16px;align-items:center;padding:10px 14px;font-weight:700;color:var(--sub)}
+.nav a:hover{color:#fff}
+.lib{flex:1;padding:12px 8px;overflow:hidden}
+.lib h4{margin:6px 14px 14px;color:var(--sub);display:flex;justify-content:space-between}
+.lib .item{display:flex;gap:12px;align-items:center;padding:8px 14px;border-radius:6px}
+.lib .item:hover{background:var(--hover)}
+.lib .item i{width:44px;height:44px;border-radius:4px;background:#333;flex:none}
+.lib .item b{display:block;font-size:14px}
+.lib .item span{font-size:13px;color:var(--sub)}
+main{grid-row:1;overflow-y:auto;border-radius:8px;background:linear-gradient(180deg,#5a2a1c 0,#2a1812 340px,var(--bg) 560px)}
+.top{position:sticky;top:0;display:flex;justify-content:space-between;padding:16px 24px;z-index:3}
+.top .arrows{display:flex;gap:8px}
+.circ{width:32px;height:32px;border-radius:50%;background:rgba(0,0,0,.6);display:grid;place-items:center}
+.top .right{display:flex;gap:12px;align-items:center}
+.pill{background:#fff;color:#000;font-weight:700;font-size:14px;padding:8px 18px;border-radius:99px}
+.pill.dark{background:rgba(0,0,0,.6);color:#fff}
+.hero{display:flex;gap:24px;align-items:flex-end;padding:0 24px 24px}
+.cover{width:232px;height:232px;border-radius:6px;box-shadow:0 4px 60px rgba(0,0,0,.5);flex:none;overflow:hidden}
+.hero small{font-size:13px;font-weight:700}
+.hero h1{font-size:clamp(36px,6vw,80px);line-height:1;margin:8px 0 16px;letter-spacing:-2px}
+.hero p{margin:0;font-size:14px;color:#ddd}
+.bar{display:flex;align-items:center;gap:24px;padding:20px 24px;background:rgba(0,0,0,.2)}
+.big{width:56px;height:56px;border-radius:50%;background:var(--green);border:0;display:grid;place-items:center;cursor:pointer;color:#000;transition:transform .1s}
+.big:hover{transform:scale(1.06)}
+.ghost{border:1px solid #7c7c7c;border-radius:4px;padding:6px 16px;font-weight:700;font-size:14px;color:#fff;background:none}
+.ghost:hover{border-color:#fff;transform:scale(1.03)}
+.ico{color:var(--sub);cursor:pointer;background:none;border:0;padding:0;display:grid}
+.ico:hover{color:#fff}
+.cols{display:grid;grid-template-columns:2fr 1fr;gap:32px;padding:8px 24px 40px}
+h2{font-size:24px;margin:24px 0 12px}
+.desc p{color:#d0d0d0;line-height:1.6;font-size:15px;margin:0 0 14px}
+.ep{display:flex;gap:16px;padding:14px;border-radius:8px;background:var(--panel);margin-bottom:8px;align-items:center}
+.ep:hover{background:var(--hover)}
+.ep .cover{width:96px;height:96px;box-shadow:none}
+.ep h3{margin:0 0 4px;font-size:16px}
+.ep p{margin:0;color:var(--sub);font-size:13px;line-height:1.4}
+.chap{list-style:none;padding:0;margin:0}
+.chap li{display:flex;gap:14px;padding:11px 8px;border-radius:6px;color:#d0d0d0;font-size:14px;align-items:center;cursor:pointer}
+.chap li:hover{background:var(--hover);color:#fff}
+.chap li span{color:var(--sub);width:18px;text-align:right}
+.src a{display:block;background:var(--panel);padding:14px 16px;border-radius:8px;margin-bottom:8px}
+.src a:hover{background:var(--hover)}
+.src b{display:block;font-size:15px}
+.src span{font-size:13px;color:var(--sub)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:#2a2a2a;border-radius:99px;padding:7px 14px;font-size:13px}
+.player{grid-column:1/3;display:grid;grid-template-columns:1fr 2fr 1fr;align-items:center;padding:0 16px;background:#000}
+.now{display:flex;gap:14px;align-items:center;min-width:0}
+.now .cover{width:56px;height:56px;box-shadow:none}
+.now b{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now span{font-size:12px;color:var(--sub)}
+.ctrl{display:flex;flex-direction:column;gap:8px;align-items:center}
+.btns{display:flex;gap:20px;align-items:center}
+.small{width:32px;height:32px;border-radius:50%;background:#fff;border:0;display:grid;place-items:center;cursor:pointer;color:#000}
+.small:hover{transform:scale(1.06)}
+.seek{display:flex;gap:8px;align-items:center;width:100%;max-width:560px;font-size:12px;color:var(--sub)}
+input[type=range]{-webkit-appearance:none;appearance:none;height:4px;border-radius:2px;background:linear-gradient(90deg,#fff var(--p,0%),#4d4d4d var(--p,0%));outline:0;flex:1;cursor:pointer;margin:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:#fff;opacity:0}
+input[type=range]:hover::-webkit-slider-thumb{opacity:1}
+input[type=range]:hover{background:linear-gradient(90deg,var(--green) var(--p,0%),#4d4d4d var(--p,0%))}
+.vol{display:flex;gap:12px;justify-content:flex-end;align-items:center}
+.vol input{max-width:100px}
+.speed{font-size:12px;font-weight:700;border:1px solid #555;color:#fff;background:none;border-radius:4px;padding:3px 7px;cursor:pointer}
+#hint{display:none;color:var(--sub);font-size:13px;padding:0 24px 10px}
+@media(max-width:900px){
+body{grid-template-columns:1fr;grid-template-rows:1fr 150px}
+.side{display:none}
+.player{grid-column:1;grid-template-columns:1fr;gap:6px;padding:10px 16px}
+.now,.vol{display:none}
+.hero{flex-direction:column;align-items:flex-start}
+.cover{width:180px;height:180px}
+.cols{grid-template-columns:1fr}
+.bar{gap:14px;flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+<defs>
+<symbol id="art" viewBox="0 0 300 300">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a36"/><stop offset="1" stop-color="#7a1230"/></linearGradient>
+<radialGradient id="g2" cx=".5" cy=".4" r=".6"><stop offset="0" stop-color="#ffd2a8" stop-opacity=".9"/><stop offset="1" stop-color="#ffd2a8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="300" height="300" fill="url(#g1)"/>
+<circle cx="150" cy="120" r="110" fill="url(#g2)"/>
+<g fill="none" stroke="#1a0b10" stroke-opacity=".35" stroke-width="2">
+<circle cx="150" cy="120" r="50"/><circle cx="150" cy="120" r="75"/><circle cx="150" cy="120" r="100"/><circle cx="150" cy="120" r="125"/>
+</g>
+<rect x="128" y="62" width="44" height="76" rx="22" fill="#1a0b10"/>
+<path d="M112 118a38 38 0 0 0 76 0M150 156v26M126 182h48" fill="none" stroke="#1a0b10" stroke-width="7" stroke-linecap="round"/>
+<path d="M128 84h44M128 98h44M128 112h44" stroke="#ff5a36" stroke-width="3"/>
+<rect x="0" y="212" width="300" height="88" fill="#1a0b10"/>
+<text x="150" y="258" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-weight="800" font-size="40" fill="#fff" letter-spacing="-1">unfiltered</text>
+<text x="150" y="280" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#ff9b80" letter-spacing="3">DER PODCAST</text>
+</symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.8l-12-7.5A1 1 0 0 0 7 4.5z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4h4v16H6zM14 4h4v16h-4z"/></symbol>
+</defs>
+</svg>
+
+<aside class="side">
+<nav class="box nav">
+<a href="https://open.spotify.com" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 3 10v11h6v-7h6v7h6V10z"/></svg>Startseite</a>
+<a href="https://open.spotify.com/search" target="_blank" rel="noopener"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>Suche</a>
+</nav>
+<div class="box lib">
+<h4><a href="https://open.spotify.com/collection/podcasts" target="_blank" rel="noopener">Deine Bibliothek</a><span>+</span></h4>
+<a class="item" href="https://open.spotify.com" target="_blank" rel="noopener"><i style="background:linear-gradient(135deg,#4500f5,#8d8dff)"></i><div><b>Lieblingssongs</b><span>Playlist</span></div></a>
+<a class="item" href="https://open.spotify.com" target="_blank" rel="noopener"><svg width="44" height="44" class="cover" style="width:44px;height:44px;border-radius:4px;box-shadow:none"><use href="#art"/></svg><div><b>Unfiltered</b><span>Podcast</span></div></a>
+<a class="item" href="https://open.spotify.com" target="_blank" rel="noopener"><i style="background:linear-gradient(135deg,#1db954,#0b3d1d)"></i><div><b>Daily Mix 1</b><span>Playlist</span></div></a>
+</div>
+</aside>
+
+<main>
+<div class="top">
+<div class="arrows"><a class="circ" href="https://open.spotify.com" target="_blank" rel="noopener">&#8249;</a><a class="circ" href="https://open.spotify.com" target="_blank" rel="noopener">&#8250;</a></div>
+<div class="right"><a class="pill" href="https://www.spotify.com/premium/" target="_blank" rel="noopener">Premium entdecken</a><a class="circ" href="https://open.spotify.com" target="_blank" rel="noopener">&#9679;</a></div>
+</div>
+
+<section class="hero">
+<svg class="cover"><use href="#art"/></svg>
+<div>
+<small>Podcast-Folge</small>
+<h1>Nordkorea: Menschenrechte hinter geschlossenen Grenzen</h1>
+<p><b>Unfiltered</b> &middot; Folge 1 &middot; Menschenrechte &middot; 3 Sprecher</p>
+</div>
+</section>
+
+<div class="bar">
+<button class="big" id="bigPlay" aria-label="Abspielen"><svg width="28" height="28"><use id="bigIcon" href="#play"/></svg></button>
+<a class="ghost" href="https://open.spotify.com" target="_blank" rel="noopener">Folgen</a>
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Speichern"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M7 12h10"/></svg></a>
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Herunterladen"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v9m-4-3 4 4 4-4"/></svg></a>
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Teilen"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 15V3m-4 4 4-4 4 4M5 12v8h14v-8"/></svg></a>
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Mehr"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></a>
+</div>
+<div id="hint">Keine Datei episode.mp3 gefunden.</div>
+
+<div class="cols">
+<div>
+<div class="desc">
+<h2>Über diese Folge</h2>
+<p>Über Nordkorea hört man immer wieder etwas in den Nachrichten, doch wie sieht das Leben dort für die normale Bevölkerung aus? Drei Stimmen sprechen über Meinungs- und Pressefreiheit, Bewegungsfreiheit, politische Inhaftierungen und fehlende faire Verfahren.</p>
+<p>Wir ordnen die Lage anhand der Allgemeinen Erklärung der Menschenrechte (Artikel 3, 9, 10, 13 und 19) ein, beleuchten die historischen Hintergründe und fragen, was die internationale Gemeinschaft tun kann, ohne die Bevölkerung zusätzlich zu belasten.</p>
+<p>Die aktuellen UN-Berichte von 2024 und 2025 bestätigen die beschriebenen Einschränkungen, unter anderem bei Meinungsfreiheit, Bewegungsfreiheit, Haftbedingungen und Zwangsarbeit.</p>
+<div class="tags"><span>Menschenrechte</span><span>Nordkorea</span><span>Meinungsfreiheit</span><span>UN-Berichte</span><span>Politik</span></div>
+</div>
+
+<h2>Kapitel</h2>
+<ul class="chap">
+<li><span>1</span>Einstieg</li>
+<li><span>2</span>Die konkreten Menschenrechtsverletzungen</li>
+<li><span>3</span>Menschenrechtliche Einordnung</li>
+<li><span>4</span>Ursachen und Hintergründe</li>
+<li><span>5</span>Folgen für die Betroffenen</li>
+<li><span>6</span>Reaktionen und Handlungsmöglichkeiten</li>
+<li><span>7</span>Eigene Bewertung und Diskussion</li>
+</ul>
+
+<h2>Alle Folgen</h2>
+<a class="ep" href="https://open.spotify.com" target="_blank" rel="noopener">
+<svg class="cover"><use href="#art"/></svg>
+<div><h3>Nordkorea: Menschenrechte hinter geschlossenen Grenzen</h3><p>Was wir über die Menschenrechtslage wissen, was wir nicht überprüfen können und was getan werden kann.</p></div>
+</a>
+</div>
+
+<div class="src">
+<h2>Quellen</h2>
+<a href="https://www.ohchr.org/" target="_blank" rel="noopener"><b>UN-Menschenrechtsbüro (OHCHR)</b><span>Berichte zur Menschenrechtslage in Nordkorea</span></a>
+<a href="https://www.amnesty.org/" target="_blank" rel="noopener"><b>Amnesty International</b><span>Länderberichte und Dokumentation</span></a>
+<a href="https://www.hrw.org/" target="_blank" rel="noopener"><b>Human Rights Watch</b><span>Untersuchungen zu Menschenrechtsverletzungen</span></a>
+<a href="https://www.un.org/en/about-us/universal-declaration-of-human-rights" target="_blank" rel="noopener"><b>Allgemeine Erklärung der Menschenrechte</b><span>Grundlage der menschenrechtlichen Einordnung</span></a>
+</div>
+</div>
+</main>
+
+<footer class="player">
+<div class="now">
+<svg class="cover"><use href="#art"/></svg>
+<div style="min-width:0"><b>Nordkorea: Menschenrechte hinter geschlossenen Grenzen</b><span>Unfiltered</span></div>
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Gefällt mir"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-8-5.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.500-8 11-8 11z"/></svg></a>
+</div>
+<div class="ctrl">
+<div class="btns">
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Zufall"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h4l10 12h4M3 18h4l3-3.500M14 9l3-3h4M18 3l3 3-3 3M18 15l3 3-3 3"/></svg></a>
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Zurück"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg></a>
+<button class="small" id="miniPlay" aria-label="Abspielen"><svg width="18" height="18"><use id="miniIcon" href="#play"/></svg></button>
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Weiter"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg></a>
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Wiederholen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 2l4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/></svg></a>
+</div>
+<div class="seek"><span id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" value="0"><span id="dur">0:00</span></div>
+</div>
+<div class="vol">
+<button class="speed" id="speed">1x</button>
+<a class="ico" href="https://open.spotify.com" target="_blank" rel="noopener" aria-label="Warteschlange"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 12h14M3 18h8M17 15v6l5-3z"/></svg></a>
+<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:var(--sub)"><path d="M3 9v6h4l5 4V5L7 9zM16 8a5 5 0 0 1 0 8"/></svg>
+<input type="range" id="vol" min="0" max="100" value="80">
+</div>
+</footer>
+
+<audio id="a" src="podcast/podcastethik.mp3" preload="auto"></audio>
+<script>
+const $=id=>document.getElementById(id),a=$('a'),seek=$('seek'),vol=$('vol');
+const fmt=s=>isFinite(s)?Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0'):'0:00';
+const fill=(el)=>el.style.setProperty('--p',(el.value/el.max*100)+'%');
+a.volume=.8;fill(vol);
+a.addEventListener('error',()=>{$('hint').style.display='block'});
+a.addEventListener('loadedmetadata',()=>{$('hint').style.display='none';$('dur').textContent=fmt(a.duration)});
+a.addEventListener('timeupdate',()=>{if(a.duration){seek.value=a.currentTime/a.duration*1000;fill(seek)}$('cur').textContent=fmt(a.currentTime)});
+const icon=()=>{const h=a.paused?'#play':'#pause';$('bigIcon').setAttribute('href',h);$('miniIcon').setAttribute('href',h)};
+a.addEventListener('play',icon);a.addEventListener('pause',icon);a.addEventListener('ended',icon);
+const toggle=()=>{a.paused?a.play().catch(()=>{}):a.pause()};
+$('bigPlay').onclick=$('miniPlay').onclick=toggle;
+seek.oninput=()=>{if(a.duration)a.currentTime=seek.value/1000*a.duration;fill(seek)};
+vol.oninput=()=>{a.volume=vol.value/100;fill(vol)};
+const rates=[1,1.25,1.5,2,.75];let r=0;
+$('speed').onclick=()=>{r=(r+1)%rates.length;a.playbackRate=rates[r];$('speed').textContent=rates[r]+'x'};
+</script>
+</body>
+</html>
